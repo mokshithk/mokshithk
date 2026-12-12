@@ -16,16 +16,16 @@ I'm a BCA graduate currently pursuing my MCA, with a strong interest in software
 
 **› stack**
 
-<samp>python</samp> · <samp>django</samp> · <samp>javascript</samp> · <samp>springboot</samp> · <samp>MYSQL</samp> · <samp>git</samp> · <samp>Java</samp> · <samp>PHP</samp>
+<samp>python</samp> · <samp>django</samp> · <samp>javascript</samp> · <samp>spring boot</samp> · <samp>mysql</samp> · <samp>git</samp> · <samp>java</samp> · <samp>php</samp>
 
 ---
 
 **› projects**
 
-**[TastyGO](https://github.com/mokshithk/TastyGo-Food-Ordering-System)** · `php, mysql`
+**[TastyGo](https://github.com/mokshithk/TastyGo-Food-Ordering-System)** · `php, mysql`
 A web-based food service management system for a single restaurant.
 
-**[Eco-Track](https://github.com/mokshithk/ecotrack-django-python-project)** · `python, django`
+**[EcoTrack](https://github.com/mokshithk/ecotrack-django-python-project)** · `python, django`
 Architected a full-stack corporate carbon auditing platform using Python and Django.
 
 **[Banking System](https://github.com/mokshithk/BankingSystem-JavaProject)** · `java, mysql`
