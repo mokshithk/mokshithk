@@ -4,7 +4,7 @@
 
 > MCA Student | Aspiring Software Developer | AI & Technology Enthusiast
 
-[linkedin](https://www.linkedin.com/in/mokshith-mokshith-7126a8343) · [instagram](https://www.instagram.com/mokshithkulal_) · [email](mailto:mokshithkulal78@gmail.com)
+[linkedin](https://www.linkedin.com/in/mokshith-mokshith-7126a8343) · [instagram](https://www.instagram.com/mokshith_kulalL) · [email](mailto:mokshithkulal78@gmail.com)
 
 ---
 
