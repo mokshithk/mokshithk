@@ -17,7 +17,6 @@
     }
   </style>
   <text x="4" y="9" class="lbl">Dec</text>
-  <text x="10" y="25" text-anchor="middle" class="l0">.</text>
   <text x="10" y="39" text-anchor="middle" class="l0">.</text>
   <text x="10" y="53" text-anchor="middle" class="l0">.</text>
   <text x="10" y="67" text-anchor="middle" class="l0">.</text>
@@ -394,5 +393,6 @@
   <text x="622" y="95" text-anchor="middle" class="l1">:</text>
   <text x="622" y="109" text-anchor="middle" class="l1">:</text>
   <text x="634" y="25" text-anchor="middle" class="l3">#</text>
+  <text x="634" y="39" text-anchor="middle" class="l0">.</text>
   <text x="640" y="125" text-anchor="end" class="lbl">less <tspan class="l0">.</tspan> <tspan class="l1">:</tspan> <tspan class="l2">+</tspan> <tspan class="l3">#</tspan> <tspan class="l4">@</tspan> more</text>
 </svg>
