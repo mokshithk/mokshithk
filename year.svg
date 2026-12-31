@@ -16,8 +16,7 @@
       .l4 { fill: #f0f6fc; font-weight: 700; }
     }
   </style>
-  <text x="4" y="9" class="lbl">Dec</text>
-  <text x="10" y="67" text-anchor="middle" class="l0">.</text>
+  <text x="4" y="9" class="lbl">Jan</text>
   <text x="10" y="81" text-anchor="middle" class="l0">.</text>
   <text x="10" y="95" text-anchor="middle" class="l0">.</text>
   <text x="10" y="109" text-anchor="middle" class="l0">.</text>
@@ -35,7 +34,6 @@
   <text x="34" y="81" text-anchor="middle" class="l0">.</text>
   <text x="34" y="95" text-anchor="middle" class="l0">.</text>
   <text x="34" y="109" text-anchor="middle" class="l0">.</text>
-  <text x="40" y="9" class="lbl">Jan</text>
   <text x="46" y="25" text-anchor="middle" class="l0">.</text>
   <text x="46" y="39" text-anchor="middle" class="l0">.</text>
   <text x="46" y="53" text-anchor="middle" class="l0">.</text>
@@ -50,6 +48,7 @@
   <text x="58" y="81" text-anchor="middle" class="l0">.</text>
   <text x="58" y="95" text-anchor="middle" class="l0">.</text>
   <text x="58" y="109" text-anchor="middle" class="l0">.</text>
+  <text x="64" y="9" class="lbl">Feb</text>
   <text x="70" y="25" text-anchor="middle" class="l0">.</text>
   <text x="70" y="39" text-anchor="middle" class="l0">.</text>
   <text x="70" y="53" text-anchor="middle" class="l0">.</text>
@@ -57,7 +56,6 @@
   <text x="70" y="81" text-anchor="middle" class="l0">.</text>
   <text x="70" y="95" text-anchor="middle" class="l0">.</text>
   <text x="70" y="109" text-anchor="middle" class="l0">.</text>
-  <text x="76" y="9" class="lbl">Feb</text>
   <text x="82" y="25" text-anchor="middle" class="l0">.</text>
   <text x="82" y="39" text-anchor="middle" class="l0">.</text>
   <text x="82" y="53" text-anchor="middle" class="l0">.</text>
@@ -394,5 +392,6 @@
   <text x="634" y="39" text-anchor="middle" class="l1">:</text>
   <text x="634" y="53" text-anchor="middle" class="l0">.</text>
   <text x="634" y="67" text-anchor="middle" class="l3">#</text>
+  <text x="634" y="81" text-anchor="middle" class="l0">.</text>
   <text x="640" y="125" text-anchor="end" class="lbl">less <tspan class="l0">.</tspan> <tspan class="l1">:</tspan> <tspan class="l2">+</tspan> <tspan class="l3">#</tspan> <tspan class="l4">@</tspan> more</text>
 </svg>
